@@ -32,30 +32,30 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: May 8, 2026</p>
+<p class="updated">Last updated: December 22, 2026</p>
 
 <p>This Privacy Policy describes how <strong>PropJournal</strong> ("we", "our", or "the app") handles your information. PropJournal is a personal trading journal designed for prop firm traders. We are committed to protecting your privacy.</p>
 
 <h2>1. Information We Collect</h2>
 <p><strong>PropJournal does not collect, transmit, or share any personal data with us or any third party.</strong> All trading data, notes, photos, voice recordings, and account information you enter are stored:</p>
 <ul>
-  <li><strong>Locally on your device</strong> using Apple's standard storage (UserDefaults and the app's Documents directory).</li>
-  <li><strong>Optionally in your private iCloud account</strong> via Apple's iCloud Key-Value Store, if you have iCloud enabled. This sync is end-to-end between your own devices — we have no access to it.</li>
+  <li><strong>Locally on your device</strong> using Apple's standard storage.</li>
+  <li><strong>Optionally in your private iCloud account</strong> through Apple's CloudKit, if you have iCloud enabled. This keeps your own devices in sync, and includes photos and voice notes. Only you can access that data; we can't.</li>
 </ul>
 
 <h2>2. Data We Do Not Collect</h2>
 <ul>
   <li>We do not use any analytics SDKs (no Google Analytics, no Firebase, no Mixpanel, etc.).</li>
   <li>We do not use any advertising or tracking frameworks.</li>
-  <li>We do not collect your name, email, location, IP address, or device identifiers.</li>
+  <li>The app does not collect your name, email, location, IP address, or device identifiers.</li>
   <li>We do not have any servers that receive your data.</li>
 </ul>
 
 <h2>3. Voice Notes and Transcription</h2>
-<p>If you choose to record voice notes, the audio is stored locally in your device's Documents directory. Voice transcription is performed <strong>on-device</strong> using Apple's <code>SFSpeechRecognizer</code> framework. Transcripts are not sent to our servers (we don't have any) and are stored only with the trade you attached them to.</p>
+<p>If you choose to record voice notes, the audio is stored on your device and, if iCloud is enabled, in your private iCloud account. Voice transcription uses Apple's speech recognition, which may send the audio to Apple to be processed, under Apple's Privacy Policy. We never receive the audio or the transcript (we have no servers). Transcripts are stored only with the trade you attached them to.</p>
 
 <h2>4. Photos</h2>
-<p>Chart screenshots and other images you attach to trades are stored locally on your device. They are never uploaded.</p>
+<p>Chart screenshots and other images you attach to trades are stored on your device and, if iCloud is enabled, in your private iCloud account. They are never sent to us or to anyone else.</p>
 
 <h2>5. Subscriptions and Payments</h2>
 <p>PropJournal offers an optional auto-renewing subscription ("PropJournal Premium") processed entirely by Apple via the App Store and StoreKit. We never see, receive, or store your payment information. All billing, refunds, and subscription management are handled by Apple under their own privacy policy.</p>
@@ -63,10 +63,10 @@
 
 <h2>6. Permissions Requested by the App</h2>
 <ul>
-  <li><strong>Microphone</strong> — only when you record a voice note. Audio is stored locally.</li>
-  <li><strong>Speech Recognition</strong> — for on-device transcription of your voice notes.</li>
+  <li><strong>Microphone</strong> — only when you record a voice note.</li>
+  <li><strong>Speech Recognition</strong> — to transcribe your voice notes with Apple's speech recognition.</li>
   <li><strong>Photo Library</strong> — only when you attach a photo to a trade.</li>
-  <li><strong>Notifications</strong> — optional, used for daily summary reminders if you enable them.</li>
+  <li><strong>Notifications</strong> — optional, used for daily summaries and limit alerts if you enable them.</li>
 </ul>
 <p>You can revoke any of these permissions at any time in iOS Settings.</p>
 
@@ -77,13 +77,16 @@
 <p>To delete all your data, simply uninstall the app from your device. If you have iCloud sync enabled, you can remove the data from iCloud via <strong>Settings → [Your Name] → iCloud → Manage Storage</strong>.</p>
 
 <h2>9. Third-Party Services</h2>
-<p>PropJournal does not integrate with any third-party services that would receive your data. The only external service used is Apple's StoreKit for processing the optional subscription, governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+<p>PropJournal does not integrate with any third-party services that would receive your data. The only external services used are Apple's: iCloud for sync, speech recognition for transcription, and StoreKit for the optional subscription, governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
 
-<h2>10. Changes to This Policy</h2>
+<h2>10. Emails You Send Us</h2>
+<p>The app may ask you once what you feel is missing. If you choose to answer, it opens a draft in your own email app that you can read, edit, send or discard. Nothing is sent unless you send it. If you do, we receive your email address, your message, and the app and iOS versions shown in the draft. We use them only to read and answer your message and to improve the app, and we do not share them. You can ask us to delete your email at any time.</p>
+
+<h2>11. Changes to This Policy</h2>
 <p>We may update this Privacy Policy occasionally. The "Last updated" date at the top will reflect any revisions. Continued use of the app after changes constitutes acceptance of the revised policy.</p>
 
-<h2>11. Contact</h2>
-<p>For privacy-related questions, contact us at: <a href="mailto:marcsamper.mail@gmail.com">marcsamper.mail@gmail.com</a></p>
+<h2>12. Contact</h2>
+<p>For privacy-related questions, contact us at: <a href="mailto:propjournalinfo@gmail.com">propjournalinfo@gmail.com</a></p>
 
 <hr style="margin-top: 40px; border: none; border-top: 1px solid #ccc;">
 <p style="text-align: center; font-size: 13px; color: #888;">© 2026 Marc Samper · PropJournal</p>
